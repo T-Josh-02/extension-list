@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #00011f;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+header{
+    display: flex;
+    padding: 7px ;
+    padding-top: 10px;
+    margin: 40px;
+    margin-left: 220px;
+    margin-right: 220px;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px;
+    border-radius: 20px;
+    background-color: #202030;
+}
+header .logo {
+    font-weight: 10px;
+    margin-left: 20px;
+    width: 70%;
+}
+.icon-sun{
+    margin-right: 20px;
+    background-color: #1c2d38;
+    padding: 4px 6px;
+    justify-self: center;
+    border: 3px;
+    border-radius: 10px;
+}
+/* Header Ends */
+
+/* navbar Start */
+.navbar {
+    margin: 0 220px;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+.nav-link {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-link div ul{
+    display: flex;
+    gap: 10px;
+   
+}
+.nav-link div ul li{
+    list-style: none;
+    background-color: #202030;
+    background-position: center;
+    padding: 6px 10px;
+    border: 1px solid #1c2d38;
+    border-radius: 22px;
+}
+.nav-link div ul li:hover{
+    background-color: #d10000;
+}
+.nav-link div ul a{
+    color: #c6cacc;
+    text-decoration: none;
+    text-align: center;
+}
+/* navbar Ends */
+
+/* List Start */
+.list{
+    margin: 20px;
+    margin-left: 200px;
+    margin-right: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+    gap: 10px;
+}
+.container{
+    border: 2px solid #1c2d38;
+    background-color: #202030;
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+    color: #c6cacc;
+}
+.list .cont{
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+}
+.list .cont img{
+    width: 45px;
+}
+.list .cont h3{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 20px;
+    font-family: sans-serif;
+    line-height: 1.7;
+}
+.list .cont p{
+    width: 180px;
+    font-size: 12px;
+    font-weight: 10px;
+}
+.btn{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 10px;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+button{
+    background-color: #202030;
+    background-position: center;
+    padding: 6px 10px;
+    border: 2px solid #1c2d38;
+    border-radius: 22px;
+}
+button a{
+    text-decoration: none;
+    color: #c6cacc;
+}
+button:hover{
+    background-color: #d10000;
+}
+.toggle-icon i{
+    font-size: 24px;
+    color: #d10000;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+/* .toggle-btn{
+    border: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    background-color: #d10000;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+} */
+/* .toggle-btn.active{
+    background-color: red;
+} */
+/* .switch {
+    display: inline-block;
+    width: 30px;
+    height: 20px;
+}
+.switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider{
+    cursor: pointer;
+    position: absolute;
+    transition: 0.4s;
+    border-radius: 20px;
+}
+.slider:before{
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 2px;
+    bottom: 2px;background-color: #fff;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+.input:checked + .slider{
+    background-color: #d10000;
+}
+.input:checked + .slider:before{
+    transform: translate(20px);
+} */
+/* Container End */
+
+
+/* media querry start */
+@media (max-width: 768px){
+    header, .navbar {
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .list{
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .list .cont p{
+        width: auto;
+    }
+}
+
+@media (max-width:750px){
+    header, .navbar {
+        /* flex-direction: column; */
+        align-items: flex-start;
+        margin: 10px;
+        display: flex;
+    }
+    .navbar{
+        justify-content: center;
+        margin-bottom: 40px;
+    }
+    .nav-link {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+    }
+    .nav-link h2{
+        padding-bottom: 30px;
+        font-size: 40px;
+        font-weight: bold;
+    }
+    .nav-link div ul{
+        display: flex;
+        gap: 10px;
+   
+    }
+    .nav-link div ul li{
+        padding: 13px 25px;
+        border: 1px solid #1c2d38;
+        border-radius: 22px;
+    }
+    .list {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+    .btn{
+        /* flex-direction: column; */
+        align-items: center;
+        gap: 10px;
+        display: flex;
+    }
+    button{
+        width: 100%;
+    }
+    .container{
+        padding: 10px;
+    }
+}
